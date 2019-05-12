@@ -16,6 +16,8 @@ Tækniskólinn
 
 - [Sprite Editor tutorial](https://unity3d.com/learn/tutorials/topics/2d-game-creation/sprite-editor)
 
+- Ég bjó til öll asset sem eru í leiknum
+
 ## Næstu Skref
 
 - Klára að gera öll borðin
